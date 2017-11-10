@@ -1,0 +1,1 @@
+this is a main class for any unknown Devices (for the future)
