@@ -32,3 +32,10 @@ INIT initulizes the class for use
 
 do keep in mind i have never tested this and it is far from beeing used
 
+##Battery
+this is an info calss for the battery
+
+
+
+
+with this calss you can get most of the information you need to operate the Brick if you have any ideas for what to add please do tell
