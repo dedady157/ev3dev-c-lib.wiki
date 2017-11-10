@@ -1,1 +1,1 @@
-its a low down version of Tachno motor so just use that page
+its a low down version of Tacho motor so just use that page
