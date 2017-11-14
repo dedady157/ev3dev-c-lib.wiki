@@ -1,1 +1,0 @@
-its a low down version of Tacho motor so just use that page
