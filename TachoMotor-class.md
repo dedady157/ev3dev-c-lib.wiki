@@ -14,6 +14,7 @@ there are a few Values
 7. RampDownSpeed                #how fast is will lose speed while breaking
 8. polarity                     #wether it will go left or right with running
 9. RPM                          #you know what this is but it inst the Current RPM its the max posibal RPM with the settings given
+
 10.Drivername                   #what driver is it using
 11.LastCommand                  #last command enterd (this is because you cant read from the command file)
 12.State                        #what state is the motor at
